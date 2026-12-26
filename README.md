@@ -6,11 +6,13 @@
 
 ## Download & Install (Android)
 
-- **Latest Release APK:** [Download ItemTracker.apk](./ItemTracker.apk)
+- **Direct APK Download (Mobile Browser / 1-Tap):** [Download ItemTracker.apk](https://github.com/divyam2356/item_finder/releases/latest/download/ItemTracker.apk)
+- **GitHub Mobile App:** Open [**Releases → Latest**](https://github.com/divyam2356/item_finder/releases/latest) and tap **`ItemTracker.apk`** under **Assets**. *(GitHub Mobile's file browser cannot download large binaries directly from the repo tree view; using Releases or the direct raw link below works reliably.)*
+- **Direct Raw Repo Mirror:** [ItemTracker.apk (Raw)](https://raw.githubusercontent.com/divyam2356/item_finder/main/ItemTracker.apk)
 - **Requirements:** Android 7.0 (API 24) or higher, portrait phone layout.
 
 ### Installation Steps
-1. Download [`ItemTracker.apk`](./ItemTracker.apk) onto your Android phone.
+1. Tap [**Download ItemTracker.apk**](https://github.com/divyam2356/item_finder/releases/latest/download/ItemTracker.apk) (or open [**Releases**](https://github.com/divyam2356/item_finder/releases/latest) in the GitHub Mobile app and download **`ItemTracker.apk`**).
 2. Open the downloaded APK from your **Files** app or browser downloads.
 3. If prompted, tap **Settings** and enable **Allow from this source** ("Install unknown apps" / Unknown Sources) for your browser or file manager.
 4. Tap **Install**, then launch **ItemTracker**.
